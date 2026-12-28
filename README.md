@@ -63,7 +63,7 @@ Point enough engines at the ground, and you leave it. There is no loading screen
 
 ## A whole solar system
 
-There are living worlds with trees and weather, deserts with dust storms, ice, poison, and lava. Each one has its own gravity, air, and trouble. Some of them have air that you can breathe. None of them are safe.
+There is a living world with trees and weather, and there are worlds of sand, ice, poison, and lava. Each one has its own gravity, air, and trouble. On the living one, you can breathe the air. None of them are safe.
 
 | | |
 | --- | --- |
