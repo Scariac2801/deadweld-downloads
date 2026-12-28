@@ -84,7 +84,7 @@ There are no pictures of it here.
 
 ## Bring somebody
 
-Two people can play on one screen, each with their own controller. You share the world and everything you build in it. You can ride along in the same truck, or go to opposite sides of the moon.
+Two people can play in the same world: on one screen, each with their own controller, or over the internet. It does not matter if one of you is on Windows and the other is on a Steam Deck. You share the world and everything you build in it. You can ride along in the same truck, or go to opposite sides of the moon.
 
 ![Two players on a split screen, one above the other](pictures/coop.jpg)
 
@@ -124,6 +124,29 @@ To remove the game, open **Settings > Apps**, find Deadweld, and choose **Uninst
 On another PC with Linux, `install.sh` works the same way, or you can run `Deadweld.x86_64` straight from the folder.
 
 To remove the game, choose **Games > Uninstall Deadweld** in Desktop Mode, or run `uninstall.sh`. It asks separately about your saves and builds.
+
+## Playing online
+
+Both of you need the same version of the game. There is nothing to sign up for.
+
+**To host:**
+
+1. Load your game, press Menu, and choose **Play online**.
+2. Choose **Host this game**. The game shows a join code with six letters and numbers.
+3. Give the code to the other player, and keep playing. They can join whenever they are ready.
+
+**To join:**
+
+1. Choose **Join a game** on the title screen, and then **Enter a join code**.
+2. Type the code. Dashes and capital letters do not matter.
+
+The world is saved on the host's device, along with every vehicle in it. The other player's bag, health, and place in the world are saved there too, and they get everything back the next time they join. Joining someone never changes your own saves.
+
+If it does not connect:
+
+- Windows may ask whether Deadweld can use your network the first time. Choose **Allow**.
+- If the game says that your two connections would not link up directly, one of your routers does not allow it. Try having the other player host. If that does not help, connect one of the devices to a different network, such as a phone hotspot.
+- If no game is found, make sure that the host still has the game open and that the code is the one on their **Play online** page.
 
 ## Updating
 
